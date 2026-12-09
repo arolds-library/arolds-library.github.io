@@ -16,13 +16,17 @@ That serves the app at http://localhost:4173 (pass another port as the first arg
 
 ### In XAMPP
 
-The app is plain HTML, CSS and JavaScript, so XAMPP's Apache serves it as it is. PHP and MySQL are not used and do not need to be running.
+The app is plain HTML, CSS and JavaScript. Apache opens `index.php` first; it holds the page with a short PHP comment on top, and loads the styles from `css/` and the scripts from `js/`. MySQL is not used and does not need to be running.
 
-1. Copy this folder into XAMPP's `htdocs` folder and name it `arolds-library`:
+1. Copy this whole folder into XAMPP's `htdocs` folder. The folder's name becomes the address, so name it `arolds-library`:
    - Windows: `C:\xampp\htdocs\arolds-library`
    - Mac: `/Applications/XAMPP/htdocs/arolds-library`
 2. Open the XAMPP Control Panel and start **Apache**.
 3. Go to http://localhost/arolds-library/
+
+To read or change the code, open the `arolds-library` folder in Visual Studio Code. Copy the whole folder, not just `index.php`: the page needs `css/`, `js/` and `assets/` beside it.
+
+`index.html` is the same page for the live copy, because GitHub Pages does not run PHP. If you change one, make the same change in the other; `python3 tools/check.py` reports when they differ.
 
 The live copy is at https://arolds-library.github.io and the source is at https://github.com/arolds-library/arolds-library.github.io.
 
@@ -33,6 +37,7 @@ On the login page, **Use the demo account** signs you in as a member whose shelv
 | Path | What it holds |
 | --- | --- |
 | `index.html` | The page and the order scripts load in |
+| `index.php` | The same page with a PHP comment on top, for XAMPP |
 | `css/folio.css` | The design system and every style, including phone and tablet layouts |
 | `js/util.js` | Small helpers: safe HTML templates, DOM, formatting, hashing |
 | `js/motion.js` | Springs, page transitions, gestures, confetti, Reduce Motion |

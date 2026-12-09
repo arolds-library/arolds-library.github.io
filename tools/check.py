@@ -336,6 +336,14 @@ def main():
         stop(server)
         shutil.rmtree(tmp, ignore_errors=True)
 
+    with open(os.path.join(ROOT, 'index.html'), encoding='utf-8') as f:
+        html = f.read()
+    with open(os.path.join(ROOT, 'index.php'), encoding='utf-8') as f:
+        php = f.read()
+    head, sep, body = php.partition('?>\n')
+    check('xampp: index.php is a PHP comment followed by the same page as index.html',
+          head.startswith('<?php') and sep and body == html)
+
     bad = [r for r in RESULTS if not r[1]]
     print('\n%d checks, %d failed' % (len(RESULTS), len(bad)))
     if out:
