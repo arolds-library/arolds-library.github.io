@@ -14,6 +14,18 @@ python3 serve.py
 
 That serves the app at http://localhost:4173 (pass another port as the first argument).
 
+### In XAMPP
+
+The app is plain HTML, CSS and JavaScript, so XAMPP's Apache serves it as it is. PHP and MySQL are not used and do not need to be running.
+
+1. Copy this folder into XAMPP's `htdocs` folder and name it `arolds-library`:
+   - Windows: `C:\xampp\htdocs\arolds-library`
+   - Mac: `/Applications/XAMPP/htdocs/arolds-library`
+2. Open the XAMPP Control Panel and start **Apache**.
+3. Go to http://localhost/arolds-library/
+
+The live copy is at https://arolds-library.github.io and the source is at https://github.com/arolds-library/arolds-library.github.io.
+
 On the login page, **Use the demo account** signs you in as a member whose shelves are already filled. You can also sign up, or browse the Top Charts and book pages without an account.
 
 ## What is where
