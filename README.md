@@ -16,13 +16,15 @@ That serves the app at http://localhost:4173 (pass another port as the first arg
 
 ### In XAMPP
 
-The app is plain HTML, CSS and JavaScript. Apache opens `index.php` first; it holds the page with a short PHP comment on top, and loads the styles from `css/` and the scripts from `js/`. MySQL is not used and does not need to be running.
+The app is plain HTML, CSS and JavaScript. `index.php` holds the page with a short PHP comment on top, and loads the styles from `css/` and the scripts from `js/`. MySQL is not used and does not need to be running.
 
 1. Copy this whole folder into XAMPP's `htdocs` folder. The folder's name becomes the address, so name it `arolds-library`:
    - Windows: `C:\xampp\htdocs\arolds-library`
    - Mac: `/Applications/XAMPP/htdocs/arolds-library`
 2. Open the XAMPP Control Panel and start **Apache**.
-3. Go to http://localhost/arolds-library/
+3. Go to http://localhost/arolds-library/index.php
+
+http://localhost/arolds-library/ opens the same page: Apache picks `index.php` or `index.html`, whichever its settings list first (XAMPP on Mac lists `index.html` first).
 
 To read or change the code, open the `arolds-library` folder in Visual Studio Code. Copy the whole folder, not just `index.php`: the page needs `css/`, `js/` and `assets/` beside it.
 

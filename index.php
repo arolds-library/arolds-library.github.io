@@ -2,7 +2,9 @@
 /*
  * Arold's Library
  *
- * XAMPP's Apache opens this file first. The whole app runs in the browser:
+ * The page for XAMPP, at http://localhost/arolds-library/index.php
+ * (or /arolds-library/ where Apache looks for index.php before index.html).
+ * The whole app runs in the browser:
  * the page is below, the styles are in css/ and the scripts are in js/.
  * No PHP code or MySQL database is needed.
  *
